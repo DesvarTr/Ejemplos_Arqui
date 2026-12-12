@@ -1,6 +1,6 @@
 .global _start
 
-.data:
+.data
 a: .word -1, -2, -3
 
 .text

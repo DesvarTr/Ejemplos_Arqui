@@ -11,7 +11,7 @@ _start:
     mov x0, #0      // return value
 
     mov x8, #93     // exit
-    sVc #0
+    svc #0
 
 .data
 msg: .asciz "Hello, World!\n"

@@ -1,7 +1,7 @@
-global _start
+.global _start
 
 .data                   // pointer
-ptr: .word
+ptr: .word 0
 
 .text
 _start:

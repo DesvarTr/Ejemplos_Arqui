@@ -20,6 +20,7 @@ _start:
 
     mov x0, #0      // return value
     mov x8, #93     // exit syscal_num
+    svc #0
 
 .data
 msg: .asciz "Enter a text: "
