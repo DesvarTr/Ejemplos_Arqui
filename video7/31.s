@@ -36,7 +36,7 @@ case3:                  // add ASCII of 3 to buffer
 
 end:
     add x1, x1, #1      // add new line to buffer
-    mov x1, #10
+    mov x2, #10
     strb w2, [x1]
 
     mov x0, #1          // print buffer
