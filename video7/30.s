@@ -1,9 +1,9 @@
 .global _start
 
 .data
-pos: .asicz "The number is positive\n"
-neg: .asicz "The number es negative\n"
-neu: .asicz "The number is neutral\n"
+pos: .asciz "The number is positive\n"
+neg: .asciz "The number es negative\n"
+neu: .asciz "The number is neutral\n"
 
 .text
 _start:
@@ -15,7 +15,7 @@ if:
     beq else            // if x0 == 0 branche else
 
     mov x0, #1          // positive number
-    ldre x1, =pos
+    ldr x1, =pos
     mov x2, #23
     b endif
 
@@ -37,4 +37,3 @@ endif:
     mov x0, #0          // exit
     mov x8, #93
     svc #0
-    
