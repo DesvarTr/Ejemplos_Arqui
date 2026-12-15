@@ -42,6 +42,8 @@ end:
     mov x0, #1          // print buffer
     ldr x1, =buffer
     mov x2, #2
+    mov x8, #64
+    svc #0
 
     mov x0, #0          // exit
     mov x8, #93
