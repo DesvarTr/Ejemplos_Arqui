@@ -10,7 +10,7 @@ _start:
     mov x2, #'a'            // initial symbol
 
 loop:
-    strb w2, [0]            // store symbol in buffer
+    strb w2, [x0]            // store symbol in buffer
     add x2, x2, #1          // symbol increment
     sub x1, x1, #1          // counter decrement
     add x0, x0, #1          // buffer increment
@@ -28,4 +28,3 @@ loop:
     mov x0, #0              // exit
     mov x8, #93
     svc #0
-    
