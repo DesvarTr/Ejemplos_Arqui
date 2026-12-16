@@ -1,7 +1,7 @@
 .global _start
 
 _start:
-    mov x0, #10         // initialization
+    mov x0, #0         // initialization
     mov x1, #3
     mov x2, #2
 
@@ -14,4 +14,3 @@ while:                  // while x2!=0
 end:
     mov x8, #93         // exit
     svc #0
-    
