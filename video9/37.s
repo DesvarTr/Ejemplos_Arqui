@@ -9,7 +9,7 @@ _start:
     mov x1, #'5'            // end = 5
     mov x2, #'1'            // i = 1
 
-loop:
+loop1:
     cmp x2, x1
     bgt endloop1            // branch endloop1 if i > end
     mov x3, #'1'            // j = 1
@@ -44,4 +44,3 @@ endloop1:
         mov x0, #0
         mov x8, #93
         svc #0
-        
