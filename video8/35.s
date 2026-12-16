@@ -5,7 +5,7 @@ str: .skip 27               // reservar espacio para 26 letras + '\n'
 
 .text
 _start:
-    ldr x9, =str            // x0 = buffer address
+    ldr x0, =str            // x0 = buffer address
     mov x1, #26             // initial counter
     mov x2, #'a'            // initial symbol
 
