@@ -19,6 +19,6 @@ fact:
     bl      fact
 
 end:
-    ldp      fp, lr, [sp], #15       // restore fp and lr
+    ldp      fp, lr, [sp], #16       // restore fp and lr
     ret
     
