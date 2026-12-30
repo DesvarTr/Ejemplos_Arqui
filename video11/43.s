@@ -25,7 +25,7 @@ end_count:
     strb    w14, [x10]
     add     x10, x10, #-1       // ready to store number
 
-Loop:
+loop:
     udiv    x12, x9, x11        // x12 = num / 10
     mul     x13, x12, x11       // x13 = x12 * 10
     sub     x13, x9, x13        // remainder
