@@ -30,7 +30,7 @@ _start:
     ldr     w11, [x11]          // Load 32 bits
     add     x12, x10,x12
     Ldr     w12, [x12]          // load 32 bits
-    mol     x13, x11, x12       // x13 = x11 * x12 (a)
+    mul     x13, x11, x12       // x13 = x11 * x12 (a)
 
     mov     x0, #1              // x11 = offset matrix[1, 0]
     mov     x1, #0
