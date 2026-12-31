@@ -5,7 +5,7 @@ filename: .asciz "test. txt"
 buffer: .asciz "Hello, \nWorld! \n"
 
 .text
-start:
+_start:
     mov     x0, #-100           // load AT_FDCWD
     ldr     x1, =filename       // load filename address
     mov     x2, #101            // O_CREATE | O_WRONLY

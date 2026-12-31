@@ -7,7 +7,7 @@ filename: .asciz "test. txt"
 buffer: .space 1024
 
 .text
-start:
+_start:
     mov     x0, #-100           // load AT_FDCWD
     ldr     x1, =filename       // load filename address
     mov     x2, #0              // O_RDONLY

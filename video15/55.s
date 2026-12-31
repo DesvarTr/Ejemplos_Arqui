@@ -4,7 +4,7 @@
 arg1: .space 32
 
 .text
-start:
+_start:
     ldr     x0, [sp, #16]           // argv[1] address
     ldr     x1, =arg1
     mov     x2, #0
@@ -31,4 +31,3 @@ end:                                // add enter and eof
 
     mov     x8, #93                 // exit
     svc     #0
-    
