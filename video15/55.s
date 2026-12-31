@@ -9,7 +9,7 @@ _start:
     ldr     x1, =arg1
     mov     x2, #0
 
-Loop:                               // read argv[1]
+loop:                               // read argv[1]
     ldrb    w3, [x0, x2]
     cmp     w3, #0
     beq     end
