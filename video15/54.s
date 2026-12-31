@@ -1,7 +1,7 @@
 .global _start
 
 .data
-filename: .asciz "test. txt"
+filename: .asciz "test.txt"
 
 .bss
 buffer: .space 1024

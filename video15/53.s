@@ -1,7 +1,7 @@
 .global _start
 
 .data
-filename: .asciz "test. txt"
+filename: .asciz "test.txt"
 buffer: .asciz "Hello, \nWorld! \n"
 
 .text
@@ -26,4 +26,3 @@ _start:
 
     mov     x8, #93             // load exit
     svc     #0                  // syscall
-    
