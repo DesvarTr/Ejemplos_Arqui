@@ -55,7 +55,7 @@ push:
 // list printing procedure
 
 print:
-    str     lr, fp, [sp, #-16]!     // push lr
+    stp     lr, fp, [sp, #-16]!     // push lr
     mov     fp, sp                  // establecer nuevo marco
     mov     x21, x0                 // tmp = head
 
